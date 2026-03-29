@@ -1,0 +1,11 @@
+data/raw/
+*.csv.gz
+*.dbc
+.env
+*.key
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+outputs/models/
